@@ -1,5 +1,5 @@
 
-let consumerName = "Bilal Ahmed";
+let consumerName = "Ahmad Ali";
 let meterNumber = "MTR-2601616";
 let unitsConsumed = 250;
 let ratePerUnit = 10;
