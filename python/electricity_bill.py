@@ -1,6 +1,6 @@
 
-consumer_name = "Bilal Ahmed"
-meter_number = "MTR-558201"
+consumer_name = "Ahmad Ali"
+meter_number = "MTR-2601616"
 units_consumed = 250
 rate_per_unit = 10
 
