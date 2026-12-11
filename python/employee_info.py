@@ -1,6 +1,6 @@
 
-employee_name = "Usman Tariq"
-employee_id = "EMP-1024"
+employee_name = "Ahmad Ali"
+employee_id = "EMP-2601616"
 designation = "Software Engineer"
 monthly_salary = 120000
 
