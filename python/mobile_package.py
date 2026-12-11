@@ -1,5 +1,5 @@
 
-customer_name = "Hamza Khan"
+customer_name = "Ahmad Ali"
 mobile_number = "0300-1234567"
 package_name = "Monthly Super Internet"
 monthly_charges = 1200
