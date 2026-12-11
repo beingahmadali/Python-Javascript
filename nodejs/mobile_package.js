@@ -1,5 +1,5 @@
 
-let customerName = "Hamza Khan";
+let customerName = "Ahmad Ali";
 let mobileNumber = "0300-1234567";
 let packageName = "Monthly Super Internet";
 let monthlyCharges = 1200;
