@@ -1,6 +1,6 @@
 
-let employeeName = "Usman Tariq";
-let employeeId = "EMP-1024";
+let employeeName = "Ahmad Ali"
+let employeeId = "EMP-2601616";
 let designation = "Software Engineer";
 let monthlySalary = 120000;
 
